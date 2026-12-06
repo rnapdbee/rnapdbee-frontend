@@ -1,4 +1,4 @@
-ARG NODE_VERSION=22-alpine
+ARG NODE_VERSION=24-alpine
 ARG NGINX_VERSION=stable-alpine
 
 FROM node:${NODE_VERSION} AS build
